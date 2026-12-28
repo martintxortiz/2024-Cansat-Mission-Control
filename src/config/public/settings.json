@@ -1,0 +1,133 @@
+{
+  "HIDDEN": {
+    "last_port": "COM4",
+    "last_bauds": "115200",
+    "reconnect": false,
+    "cloud_backup": true,
+    "autoscroll": true
+  },
+  "SETTINGS": {
+    "google": {
+      "link_google_account": {
+        "name": "Link Google Account",
+        "description": "Log In with your google account, enables cloud backup & sync.",
+        "type": "link_google",
+        "value": ""
+      },
+      "cloud_sync": {
+        "name": "Cloud Sync",
+        "description": "Cloud synced settings and dashboards.",
+        "value": false
+      }
+    },
+    "theme": {
+      "app_theme": {
+        "name": "App Color Theme",
+        "description": "Change the current color theme.",
+        "type": "select_theme",
+        "value": "dark"
+      }
+    },
+    "dashboard": {
+      "visualization_dashboard": {
+        "name": "Visualization Dashboard",
+        "description": "Change the current visualization dashboard.",
+        "type": "select_dashboard",
+        "value": "default"
+      },
+      "toggle_state": {
+        "name": "Show State Label",
+        "description": "Toggle to display the state label.",
+        "type": "toggle_widget",
+        "value": true,
+        "widget": "label_state"
+      },
+      "toggle_countdown": {
+        "name": "Show Countdown/up Label",
+        "description": "Toggle to display the countdown/up label.",
+        "type": "toggle_widget",
+        "value": false,
+        "widget": "label_countdown"
+      },
+      "terminal_write_mode": {
+        "name": "Raw Terminal Write Mode",
+        "description": "Write the values as list or raw as they come.",
+        "value": false,
+        "restart": true
+      }
+    },
+    "packet": {
+      "signature_header": {
+        "name": "Packet Signature Header",
+        "description": "Header to identify valid data packets. Leave empty to disable.",
+        "value": "#TECNO_TLM:",
+        "restart": true
+      },
+      "msg_signature_header": {
+        "name": "Msg Packet Signature Header",
+        "description": "Header to identify message packets. Leave empty to disable.",
+        "value": "#TECNO_MSG:",
+        "restart": true
+      },
+      "state_value_index": {
+        "name": "State Value Index",
+        "description": "Position of the state value within the data packet.",
+        "value": 0,
+        "restart": true
+      },
+      "count_value_index": {
+        "name": "Time Value Index",
+        "description": "Position of the value used as time within the data packet.",
+        "value": 0,
+        "restart": true
+      },
+      "split_char": {
+        "name": "Packet Split Character",
+        "description": "Character used to separate values. Example: '123;321'.",
+        "value": ";",
+        "restart": true
+      }
+    },
+    "data": {
+      "update_interval": {
+        "name": "Update Interval (ms)",
+        "description": "Frequency at which the graph and label updates occur.",
+        "value": 10,
+        "restart": true
+      },
+      "data_stale_detect_time": {
+        "name": "Data Stale Detection Time (sec)",
+        "description": "Time without receiving new data before activating data stale mode indicator.",
+        "value": 4,
+        "restart": true
+      },
+      "data_filter": {
+        "name": "Data Filtration",
+        "description": "Toggle the data filtration.",
+        "value": false
+      },
+      "recordings_path": {
+        "name": "Recording Save Folder",
+        "description": "Folder where recordings are saved.",
+        "type": "folder",
+        "value": "./recordings",
+        "restart": true
+      }
+    },
+    "advanced": {
+      "opengl_enabled": {
+        "name": "OpenGL Rendering",
+        "description": "Optimize Graph Rendering via GPU acceleration.",
+        "value": false,
+        "restart": true
+      },
+      "graphs_antialias": {
+        "name": "Graph Antialiasing",
+        "description": "Enable smooth edges on lines at the cost of reduced performance.",
+        "value": true,
+        "restart": true
+      }
+    }
+  },
+  "PREF_VERSION": "1.0.0"
+}

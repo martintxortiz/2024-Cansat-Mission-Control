@@ -1,0 +1,116 @@
+{
+  "NAME": "default",
+  "MAX_COLS": 2,
+  "PEN_WIDTH": 2,
+  "DATA_POINTS": 200,
+  "GPS_DATA_POINTS": 300,
+  "DISPLAY_BLOCKS": {
+    "STATES": {
+      "0": ["EXAMPLE", "16a085"],
+      "1": ["EXAMPLE 2", "27ae60"]
+    },
+    "LABELS": {
+      "big": [
+        {
+          "name": "EXAMPLE",
+          "unit": "m",
+          "value_index_in_chain": 1
+        },
+        {
+          "name": "EXMPl",
+          "value_index_in_chain": 2,
+          "unit": "m/s"
+        }
+      ],
+      "primary": [
+        {
+          "name": "EXAMPLE",
+          "value_index_in_chain": 4,
+          "unit": "format_seconds"
+        },
+        {
+          "name": "TLM Rate",
+          "value_index_in_chain": "",
+          "unit": "tlm_rate"
+        }
+      ],
+      "secondary": [
+        {
+          "name": "EXAMPLE",
+          "value_index_in_chain": 5,
+          "unit": "sensor"
+        },
+        {
+          "name": "EXAMPLE",
+          "value_index_in_chain": 8,
+          "unit": "\u00ba/s"
+        }
+      ]
+    },
+    "BUTTONS": [
+      {
+        "name": "BUTTON 1",
+        "payload": 0,
+        "color": "16a085"
+      },
+      {
+        "name": "BUTTON 2",
+        "payload": 33,
+        "color": "27ae60"
+      },
+      {
+        "name": "BUTTON 3",
+        "payload": "example",
+        "color": "b33939"
+      },
+      {
+        "name": "BUTTON 4",
+        "payload": "23",
+        "color": "9d4edd"
+      }
+    ],
+    "GRAPHS": [
+      {
+        "title": "One Axes",
+        "unit": "m",
+        "axes": 1,
+        "color_1": "AE2012",
+        "value_index_in_chain_1": 0,
+        "row": 0,
+        "col": 0
+      },
+      {
+        "title": "2 Axes",
+        "unit": "m",
+        "axes": 2,
+        "value_index_in_chain_1": 1,
+        "value_index_in_chain_2": 2,
+        "row": 0,
+        "col": 1
+      },
+      {
+        "title": "3 Axes",
+        "axes": 3,
+        "value_index_in_chain_1": 3,
+        "value_index_in_chain_2": 4,
+        "value_index_in_chain_3": 5,
+        "row": 1,
+        "col": 0
+      },
+      {
+        "title": "GPS",
+        "unit": "m",
+        "axes": "gps",
+        "value_index_in_chain_1": 6,
+        "value_index_in_chain_2": 7,
+        "row": 1,
+        "col": 1
+      }
+    ],
+    "FILTER_CRITERIA": {
+      "0": [0.0, 0.0],
+      "1": [-10.0, 10.0],
+      "2": [20.0, 50.0]
+    }
+  }
+}

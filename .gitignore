@@ -1,0 +1,12 @@
+__pycache__/
+.venv
+.mypy_cache
+mypy.ini
+build/
+recordings/
+exports/
+src/config/public/cloud/token.json
+src/config/private/cloud/credentials.json
+src/config/public/visualization/dashboardsa
+src/config/private/cloud/credentials.json
+benchs.txt

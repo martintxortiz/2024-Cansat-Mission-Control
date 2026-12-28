@@ -1,0 +1,63 @@
+{
+  "NAME": "cansat",
+  "MAX_COLS": 2,
+  "PEN_WIDTH": 2,
+  "DATA_POINTS": 600,
+  "GPS_DATA_POINTS": 600,
+  "DISPLAY_BLOCKS": {
+    "STATES": {
+      "0": ["READY", "7ed6df"],
+      "1": ["ASCENT", "e1b12c"],
+      "2": ["DESCENT", "9d4edd"],
+      "3": ["LANDED", "44bd32"]
+    },
+    "LABELS": {
+      "big": [
+        { "name": "Altitude", "unit": "m", "value_index_in_chain": 2 },
+        { "name": "Speed", "unit": "m/s", "value_index_in_chain": 3 }
+      ],
+      "primary": [
+        { "name": "Accel", "unit": "g", "value_index_in_chain": 4 },
+        { "name": "Pressure", "unit": "hPa", "value_index_in_chain": 9 },
+        { "name": "Temp", "unit": "\u00baC", "value_index_in_chain": 8 },
+        { "name": "TLM Rate", "unit": "tlm_rate", "value_index_in_chain": "" }
+      ],
+      "secondary": [
+        { "name": "Battery", "unit": "V", "value_index_in_chain": 10 },
+        { "name": "Parachute", "unit": "sensor", "value_index_in_chain": 11 }
+      ]
+    },
+    "BUTTONS": [
+      { "name": "CALIBRATE", "payload": "CALIBRATE", "color": "16a085" },
+      { "name": "BUZZER", "payload": "BUZZER", "color": "27ae60" },
+      { "name": "PARACHUTE", "payload": "PARACHUTE", "color": "b33939" },
+      { "name": "RESET", "payload": "RESET", "color": "9d4edd" }
+    ],
+    "GRAPHS": [
+      {
+        "title": "Altitude", "unit": "m", "axes": 1,
+        "color_1": "EE9B00", "value_index_in_chain_1": 2,
+        "row": 0, "col": 0
+      },
+      {
+        "title": "Speed", "unit": "m/s", "axes": 1,
+        "color_1": "0A9396", "value_index_in_chain_1": 3,
+        "row": 0, "col": 1
+      },
+      {
+        "title": "Attitude", "unit": "\u00ba", "axes": 3,
+        "name_1": "Roll", "name_2": "Pitch", "name_3": "Yaw",
+        "color_1": "0A9396", "color_2": "E9D8A6", "color_3": "AE2012",
+        "value_index_in_chain_1": 5, "value_index_in_chain_2": 6, "value_index_in_chain_3": 7,
+        "row": 1, "col": 0
+      },
+      {
+        "title": "Ground Track", "unit": "m", "axes": "gps",
+        "color_1": "6a994e",
+        "value_index_in_chain_1": 12, "value_index_in_chain_2": 13,
+        "row": 1, "col": 1
+      }
+    ],
+    "FILTER_CRITERIA": {}
+  }
+}

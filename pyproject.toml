@@ -1,0 +1,23 @@
+[project]
+name = "2024-cansat-mission-control"
+version = "0.1.0"
+description = "WAVES: a configurable desktop ground station for CanSat missions. Live telemetry, commands and recording over serial."
+readme = "README.md"
+authors = [
+    { name = "lowg0d", email = "lowgod_@hotmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "argcomplete>=3.9.3",
+    "google-api-python-client>=2.204.1",
+    "google-auth-oauthlib>=1.6.0",
+    "numpy>=2.5.5",
+    "pyqtgraph>=0.14.0",
+    "pyserial>=3.5",
+    "pyside6>=6.12.1",
+    "pysidesix-frameless-window>=0.8.2",
+    "requests>=2.34.2",
+]
+
+[tool.uv]
+package = false

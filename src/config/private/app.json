@@ -1,0 +1,10 @@
+{
+  "name": "waves",
+  "version": "1.0.0",
+  "dev_phase": "alpha",
+  "author": "Martin Ortiz",
+  "description": "Widget-based Analytics and Visualization Environment for Space-systems",
+  "copy_right": "2023-Present © Tecnoclub Elburgo assoc.",
+  "license": "MIT",
+  "icon": "./src/ui/assets/app.ico"
+}

@@ -1,0 +1,6 @@
+{
+  "DASHBOARDS": {
+    "cansat": "cansat_dashboard.json",
+    "default": "default_dashboard.json"
+  }
+}

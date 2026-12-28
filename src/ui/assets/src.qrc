@@ -1,0 +1,18 @@
+<RCC>
+  <qresource prefix="dark">
+    <file>icons/dark/btn_clearTerminal.png</file>
+    <file>icons/dark/btn_settingsToggle.png</file>
+    <file>icons/dark/btn_connectionDropdown.png</file>
+    <file>icons/dark/btn_smallModeTogle.png</file>
+    <file>icons/dark/btn_toggleAutoReconnection.png</file>
+    <file>icons/dark/down_arrow.png</file>
+  </qresource>
+  <qresource prefix="light">
+    <file>icons/light/btn_settingsToggle.png</file>
+    <file>icons/light/btn_clearTerminal.png</file>
+    <file>icons/light/btn_connectionDropdown.png</file>
+    <file>icons/light/btn_smallModeTogle.png</file>
+    <file>icons/light/btn_toggleAutoReconnection.png</file>
+    <file>icons/light/down_arrow.png</file>
+  </qresource>
+</RCC>
